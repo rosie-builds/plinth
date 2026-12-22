@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Project — PLINTH</title>
+<meta name="description" content="A project by Plinth, architecture and interiors studio." />
+<meta name="theme-color" content="#0c0c0c" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0c0c'/%3E%3Crect x='14' y='34' width='36' height='14' fill='%23ff3b12'/%3E%3Crect x='20' y='16' width='24' height='18' fill='%23f1f0eb'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<header class="head stuck" id="head">
+  <a class="brand" href="index.html">Plinth <span data-i18n="brand.tag">Architecture</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html#projects" data-i18n="nav.works">Works</a>
+    <a href="index.html#beforeafter" data-i18n="nav.reuse">Reuse</a>
+    <a href="index.html#process" data-i18n="nav.process">Process</a>
+    <a href="index.html#studio" data-i18n="nav.studio">Studio</a>
+    <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="tbtn" id="langToggle" type="button"><span id="langLabel">العربية</span></button>
+    <button class="tbtn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+    </button>
+    <button class="tbtn burger" id="burger" type="button" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap pp-hero">
+  <div class="meta-row">
+    <span><a href="index.html#projects" id="backLink">← <span data-i18n="pp.all">All works</span></a></span>
+    <span id="ppTag"></span>
+  </div>
+  <h1 class="display" id="ppName"></h1>
+  <div class="shot"><img id="ppHero" alt="" /></div>
+
+  <div class="pp-body">
+    <dl class="pp-facts" id="ppFacts"></dl>
+    <div class="pp-text" id="ppText"></div>
+  </div>
+
+  <div class="pp-gallery" id="ppGallery"></div>
+
+  <nav class="pp-nav">
+    <a id="ppPrev" href="#"><span data-i18n="pp.prev">Previous project</span><b></b></a>
+    <a id="ppNext" href="#" style="text-align:end"><span data-i18n="pp.next">Next project</span><b></b></a>
+  </nav>
+</main>
+
+<section class="cta">
+  <div class="wrap">
+    <span class="kicker" style="color:rgba(241,240,235,.5)" data-i18n="cta.kicker">New commissions</span>
+    <h2 class="display" style="margin-top:1.2rem" data-i18n="cta.title">Let's build<br /><span class="accent">something</span><br />that lasts.</h2>
+    <a class="mail" href="mailto:studio@plinth-archi.com">studio@plinth-archi.com</a>
+    <div class="disclaimer">
+      <p data-i18n="foot.disclaimer">Plinth is a fictional architecture studio created for a design demonstration. The practice, its people, projects, awards and contact details do not exist. All images are AI-generated; all text is illustrative.</p>
+      <p class="ar" data-i18n="foot.disclaimerAr">«بلِنث» ستوديو معماري خيالي أُنشئ لأغراض عرض التصميم فقط. المكتب وأفراده ومشاريعه وجوائزه وبيانات التواصل غير موجودة في الواقع. جميع الصور مولّدة بالذكاء الاصطناعي، وكل النصوص لأغراض التوضيح.</p>
+      <p>© 2026 Plinth</p>
+    </div>
+  </div>
+</section>
+
+<div class="drawer" id="drawer">
+  <div class="drawer-top">
+    <span class="brand">Plinth</span>
+    <button class="tbtn" type="button" id="drawerClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <a href="index.html#projects" data-i18n="nav.works">Works</a>
+  <a href="index.html#beforeafter" data-i18n="nav.reuse">Reuse</a>
+  <a href="index.html#process" data-i18n="nav.process">Process</a>
+  <a href="index.html#studio" data-i18n="nav.studio">Studio</a>
+  <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/project.js"></script>
+</body>
+</html>
