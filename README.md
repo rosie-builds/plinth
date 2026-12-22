@@ -2,7 +2,7 @@
 
 A bilingual (EN / AR) site for a fictional architecture and interiors studio. Bold minimal: oversized type, off-white paper and near-black ink, one electric accent.
 
-**Live:** https://plinth.vercel.app
+**Live:** https://plinth-plum-eight.vercel.app
 
 ## What's in it
 
